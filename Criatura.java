@@ -7,7 +7,7 @@ public class Criatura {
     private String tipo;
     private int nivel;
 
-    static int totalCriaturas;
+    static int totalCriaturas = 0;
 
     //Constructores
 
