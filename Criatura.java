@@ -76,4 +76,24 @@ public class Criatura {
     }
 
     // Getters
+
+    public String getNombre(){
+
+        return this.nombre;
+    }
+
+    public int getEdad(){
+
+        return this.edad;
+    }
+
+    public String getTipo(){
+
+        return this.tipo;
+    }
+
+    public int getNivel(){
+
+        return this.nivel;
+    }
 }
