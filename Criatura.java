@@ -36,4 +36,44 @@ public class Criatura {
     public void presentarse(){
         System.out.println("La criatura "+ this.nombre+ " aparece en el bosque.");
     }
+
+    public void subirNivel(){
+
+        this.nivel = nivel + 1;
+
+    }
+
+        public void entrenar(){
+
+        this.nivel = nivel + 2;
+        
+    }
+
+    //Setters
+
+    public void setNombre(String nombre){
+
+        this.nombre = nombre;
+
+    }
+
+    public void setEdad(int edad){
+
+        this.edad = edad;
+
+    }
+
+    public void setTipo(String tipo){
+
+        this.tipo = tipo;
+
+    }
+
+    public void setNivel(int nivel){
+
+        this.nivel = nivel;
+
+    }
+
+    // Getters
 }
